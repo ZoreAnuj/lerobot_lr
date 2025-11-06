@@ -22,6 +22,7 @@ from .smolvla.processor_smolvla import SmolVLANewLineProcessor
 from .tdmpc.configuration_tdmpc import TDMPCConfig as TDMPCConfig
 from .vqbet.configuration_vqbet import VQBeTConfig as VQBeTConfig
 from .luckyact.configuration_luckyact import LuckyACTConfig as LuckyACTConfig
+from .luckyact_pad.configuration_luckyact_pad import LuckyACTPADConfig as LuckyACTPADConfig
 
 __all__ = [
     "ACTConfig",
@@ -33,4 +34,5 @@ __all__ = [
     "VQBeTConfig",
     "GrootConfig",
     "LuckyACTConfig",
+    "LuckyACTPADConfig",
 ]

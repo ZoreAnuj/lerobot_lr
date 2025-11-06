@@ -82,6 +82,10 @@ def get_policy_class(name: str) -> type[PreTrainedPolicy]:
         from lerobot.policies.luckyact.modeling_luckyact import LuckyACTPolicy
 
         return LuckyACTPolicy
+    elif name == "luckyact_pad":
+        from lerobot.policies.luckyact_pad.modeling_luckyact_pad import LuckyACTPADPolicy
+
+        return LuckyACTPADPolicy
     elif name == "vqbet":
         from lerobot.policies.vqbet.modeling_vqbet import VQBeTPolicy
 
@@ -143,6 +147,10 @@ def make_policy_config(policy_type: str, **kwargs) -> PreTrainedConfig:
         from lerobot.policies.luckyact.configuration_luckyact import LuckyACTConfig
 
         return LuckyACTConfig(**kwargs)
+    elif policy_type == "luckyact_pad":
+        from lerobot.policies.luckyact_pad.configuration_luckyact_pad import LuckyACTPADConfig
+
+        return LuckyACTPADConfig(**kwargs)
     elif policy_type == "vqbet":
         return VQBeTConfig(**kwargs)
     elif policy_type == "pi0":
